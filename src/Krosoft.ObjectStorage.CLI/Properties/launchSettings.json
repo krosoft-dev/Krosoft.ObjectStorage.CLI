@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Krosoft.ObjectStorage.CLI": {
+      "commandName": "Project",
+      "commandLineArgs": "queues -l"
+    }
+  }
+}
